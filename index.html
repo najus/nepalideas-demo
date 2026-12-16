@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nepal Ideas demo: Human Conversation</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,900;1,9..144,900&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#171412;--muted:#6b6259;--line:#e3d9cb;--red:#c8102e;--blue:#003893;--paper:#f7f3ec;--card:#fffdf8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,'Noto Sans Devanagari',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.nav{position:sticky;top:0;z-index:10;background:rgba(247,243,236,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(227,217,203,.8)}
+.navin{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.logo{height:36px;display:block}.links{display:flex;align-items:center;gap:30px;font-weight:600}.links a:hover{color:var(--red)}
+.btn{display:inline-flex;align-items:center;gap:10px;white-space:nowrap;border-radius:999px;padding:13px 22px;font-weight:800;border:1px solid #d8cec0;background:#fff}.btn.dark{background:var(--ink);color:#fff;border-color:var(--ink)}.btn.red{background:var(--red);color:#fff;border-color:var(--red)}
+.hero{text-align:center;padding:72px 0 34px}.kicker{color:var(--red);font-size:.78rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+.hero h1{font-size:clamp(3.4rem,7.5vw,6.4rem);line-height:.98;letter-spacing:-.055em;margin:16px auto 0;max-width:920px}.hero h1 span{color:var(--red)}
+.hero .sub{font-size:clamp(1.15rem,2.2vw,1.45rem);line-height:1.55;color:var(--muted);max-width:760px;margin:24px auto 0}.ctas{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:32px}
+.triptych{display:grid;grid-template-columns:.82fr 1.36fr .82fr;gap:16px;margin:46px 0 0;align-items:stretch}
+.photo{position:relative;border-radius:24px;overflow:hidden;min-height:560px;background:#ddd}.photo img{width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0}
+.photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.58))}
+.label{position:absolute;left:20px;right:20px;bottom:20px;z-index:2;color:#fff;text-align:left}.label small{display:block;font-size:.75rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;opacity:.86;margin-bottom:6px}.label b{font-size:1.18rem;line-height:1.3}
+.conversation{position:absolute;z-index:3;left:22px;right:22px;bottom:92px;background:rgba(255,255,255,.96);border-radius:20px;padding:18px;text-align:left;box-shadow:0 20px 50px rgba(0,0,0,.22)}
+.conversation .who{color:var(--red);font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}.conversation p{margin:6px 0 0;line-height:1.55}.conversation .parent{margin-top:14px;padding-top:14px;border-top:1px solid #eee5d8}
+.miniplayer{display:flex;align-items:center;gap:12px;margin-top:16px}.play{width:46px;height:46px;border:0;border-radius:50%;background:var(--red);color:#fff;font-size:1rem;cursor:pointer;flex:0 0 46px}.track{height:5px;background:#eadfd2;border-radius:99px;flex:1;overflow:hidden}.fill{height:100%;width:0;background:var(--red)}.time{font-variant-numeric:tabular-nums;color:var(--muted);font-size:.9rem}
+.proofline{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;color:var(--muted);padding:26px 0 8px}.proofline b{color:var(--ink)}
+section{padding:76px 0}.sectionhead{max-width:780px;margin:0 auto 42px;text-align:center}.sectionhead h2{font-family:Fraunces,serif;font-size:clamp(2.4rem,5vw,4rem);line-height:1.02;letter-spacing:-.025em;margin:12px 0 0}.sectionhead p{color:var(--muted);line-height:1.65;font-size:1.05rem}
+.moments{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}.moment{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}.moment time{color:var(--red);font-weight:800}.moment h3{font-size:1.35rem;letter-spacing:-.025em;margin:14px 0 8px}.moment p{color:var(--muted);line-height:1.65;margin:0}
+.morning{margin-top:18px;border-top:1px solid var(--line)}.row{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}.row span{color:var(--muted)}.pill{border-radius:999px;padding:5px 10px;font-size:.76rem;font-weight:800;white-space:nowrap}.pill.new{background:#e3efe9;color:#0e6b52}.pill.visit{background:#e4e9f7;color:var(--blue)}
+.sample{display:grid;grid-template-columns:.9fr 1.1fr;gap:54px;align-items:center;background:var(--ink);color:#fff;border-radius:30px;padding:54px}.sample h2{font-family:Fraunces,serif;font-size:clamp(2.4rem,4.6vw,3.8rem);line-height:1.02;margin:12px 0 0}.sample p{color:#d8cdb8;line-height:1.65}.sample .kicker{color:#e8b7bf}
+.transcript{background:#241e19;border:1px solid #3a332b;border-radius:22px;padding:24px}.msg{padding:15px 0;border-bottom:1px solid #3a332b;line-height:1.6;color:#d8cdb8;transition:.25s}.msg:last-child{border-bottom:0}.msg small{display:block;color:#e8b7bf;font-weight:800;letter-spacing:.13em;text-transform:uppercase;font-size:.7rem;margin-bottom:5px}.msg.active{color:#fff}.msg.parent{padding-left:10%}
+.company{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}.company h2{font-size:clamp(2.8rem,5.5vw,4.8rem);line-height:.98;letter-spacing:-.05em;margin:12px 0 0}.company h2 span{color:var(--red)}.company .lead{font-family:Fraunces,serif;font-size:1.55rem;font-weight:700;margin:22px 0 0}.company p{color:var(--muted);line-height:1.7}
+.caps{border-top:1px solid var(--line)}.cap{display:grid;grid-template-columns:52px 1fr;gap:18px;padding:22px 0;border-bottom:1px solid var(--line)}.cap b{color:var(--blue)}.cap:nth-child(even) b{color:var(--red)}.cap h3{margin:0 0 6px}.cap p{margin:0}
+.contact{position:relative;border-radius:30px;overflow:hidden;min-height:440px;display:flex;align-items:flex-end;color:#fff}.contact img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.contact:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.72),rgba(0,0,0,.18))}.contactin{position:relative;z-index:2;padding:48px;max-width:680px}.contact h2{font-family:Fraunces,serif;font-size:clamp(2.5rem,5vw,4.2rem);line-height:1.02;margin:0}.contact p{color:#f0e6d8;line-height:1.65}
+footer{padding:34px 0 48px;color:var(--muted);display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;border-top:1px solid var(--line)}
+@media(max-width:900px){.links a:not(.btn){display:none}.nav .btn{padding:10px 14px;font-size:.9rem}.logo{height:30px}.triptych{grid-template-columns:1fr}.photo{min-height:500px}.photo.side{display:none}.moments,.sample,.company{grid-template-columns:1fr}.sample{padding:32px 24px}.contactin{padding:32px 24px}.hero{padding-top:48px}section{padding:54px 0}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap navin"><img class="logo" src="nepalideas-logo-final.png" alt="Nepal Ideas"><nav class="links"><a href="#admitra">AdMitra</a><a href="#company">About</a><a href="#contact">Contact</a><a class="btn dark" href="#sample">Sample call</a></nav></div></header>
+<main>
+  <div class="wrap hero">
+    <div class="kicker">Nepal Ideas · Our product AdMitra</div>
+    <h1>Meet AdMitra<span>.</span><br>Every admission call, answered.</h1>
+    <p class="sub">Staff answer first during school hours. AdMitra catches missed, busy, and after-hours calls in Nepali and English, then captures every inquiry for the school office.</p>
+    <div class="ctas"><a class="btn red" href="#sample">Hear the sample call</a><a class="btn" href="#admitra">See how it works</a></div>
+
+    <div class="triptych" aria-label="Parent, AdMitra conversation, and classroom">
+      <figure class="photo side"><img src="human-conversation-images/classroom.jpg" alt="Teacher with students in a Nepali classroom"><figcaption class="label"><small>During school hours</small><b>Teachers teach. Staff answer first.</b></figcaption></figure>
+      <figure class="photo"><img src="human-conversation-images/parent-child.jpg" alt="Parent preparing a child for school in Nepal">
+        <div class="conversation">
+          <div class="who">AdMitra, as the school</div>
+          <p>नमस्ते, एबीसी स्कूलमा स्वागत छ। म तपाईंलाई कसरी सहयोग गर्न सक्छु?</p>
+          <div class="parent"><div class="who">Parent</div><p>कक्षा एकमा भर्ना खुला छ?</p></div>
+          <div class="miniplayer"><button class="play" id="heroPlay" aria-label="Play sample call">▶</button><div class="track"><div class="fill" id="heroFill"></div></div><span class="time" id="heroTime">0:00 / 1:19</span></div>
+        </div>
+        <figcaption class="label"><small>After hours</small><b>A parent still gets an answer.</b></figcaption>
+      </figure>
+      <figure class="photo side"><img src="human-conversation-images/teacher.jpg" alt="Teacher leading young students around a classroom table"><figcaption class="label"><small>Next morning</small><b>The office sees every inquiry.</b></figcaption></figure>
+    </div>
+    <div class="proofline"><span><b>Humans first</b> during school hours</span><span>·</span><span><b>Nepali and English</b> on every call</span><span>·</span><span><b>Visit requests</b> for the office to confirm</span></div>
+  </div>
+
+  <section id="admitra"><div class="wrap">
+    <div class="sectionhead"><div class="kicker">A calmer front desk</div><h2>The call your office misses does not have to be lost.</h2><p>AdMitra answers from information approved by the school, asks the right follow-up questions, and turns the conversation into a clear inquiry.</p></div>
+    <div class="moments">
+      <article class="moment"><time>7:42 PM</time><h3>A parent calls after hours</h3><p>They want Class 1 admission, fees, documents, and a school visit. The office is closed.</p></article>
+      <article class="moment"><time>7:43 PM</time><h3>AdMitra answers as the school</h3><p>It greets the parent in Nepali or English, answers approved questions, and captures the child’s details and phone number.</p></article>
+      <article class="moment"><time>9:00 AM</time><h3>The office starts with a list</h3><div class="morning"><div class="row"><div><strong>Sunita Sharma</strong><br><span>Class 1 · Fees and documents</span></div><span class="pill new">New</span></div><div class="row"><div><strong>Ramesh Karki</strong><br><span>Class 6 · Transfer and bus route</span></div><span class="pill visit">Visit requested</span></div></div></article>
+    </div>
+  </div></section>
+
+  <section id="sample" style="padding-top:0"><div class="wrap"><div class="sample">
+    <div><div class="kicker">Hear AdMitra</div><h2>One admission call, start to finish.</h2><p>This staged sample uses a fictional school, child, and number. It shows the shape of a real AdMitra conversation: greeting, questions, documents, visit request, and contact capture.</p><div class="miniplayer"><button class="play" id="samplePlay" aria-label="Play sample call">▶</button><div class="track"><div class="fill" id="sampleFill"></div></div><span class="time" id="sampleTime" style="color:#d8cdb8">0:00 / 1:19</span></div><p style="font-size:.92rem">Live demo number: <b style="color:#fff">+1 (425) 666-4025</b><br>A US number for now.</p></div>
+    <div class="transcript" id="transcript">
+      <div class="msg" data-start="0"><small>AdMitra, as the school</small>नमस्ते, एबीसी स्कूलमा स्वागत छ। म तपाईंलाई कसरी सहयोग गर्न सक्छु?</div>
+      <div class="msg parent" data-start="6.21"><small>Parent</small>मेरो छोराको लागि कक्षा एकमा भर्नाको बारेमा बुझ्न चाहेको। भर्ना खुला छ?</div>
+      <div class="msg" data-start="13.30"><small>AdMitra</small>छ, कक्षा एकको भर्ना खुला छ। बच्चाको उमेर कति भयो?</div>
+      <div class="msg parent" data-start="18.79"><small>Parent</small>छ वर्ष पुग्यो। शुल्क र चाहिने कागजातहरू के के हुन्?</div>
+      <div class="msg" data-start="24.12"><small>AdMitra</small>भर्ना शुल्क र मासिक शुल्कको जानकारी दिन्छु। जन्मदर्ता, अभिभावकको नागरिकता, र अघिल्लो विद्यालयको रिपोर्ट कार्ड चाहिन्छ।</div>
+      <div class="msg parent" data-start="41.10"><small>Parent</small>विद्यालय हेर्न आउन मिल्छ?</div>
+      <div class="msg" data-start="52.43"><small>AdMitra</small>मिल्छ। तपाईंको नाम र फोन नम्बर दिनुहोस्, कार्यालयले भ्रमणको समय कन्फर्म गर्नेछ।</div>
+    </div>
+  </div></div></section>
+
+  <section id="company" style="padding-top:0"><div class="wrap company">
+    <div><div class="kicker">Nepal Ideas</div><h2>Imagine<span>.</span> Build<span>.</span> Scale<span>.</span></h2><p class="lead">Ideas engineered for impact.</p><p>Nepal Ideas is a technology and product company building intelligent solutions for real-world challenges. We combine AI, engineering, and creative problem-solving to imagine what could be better, build it, and design it to scale.</p><p>AdMitra is our first product.</p></div>
+    <div class="caps">
+      <div class="cap"><b>01</b><div><h3>Applied AI</h3><p>Voice agents and AI workflows for work that needs language and follow-through.</p></div></div>
+      <div class="cap"><b>02</b><div><h3>Automation</h3><p>Missed calls, repeated questions, and routine follow-up handled without adding office load.</p></div></div>
+      <div class="cap"><b>03</b><div><h3>Product engineering</h3><p>Practical software designed around the people who use it every day.</p></div></div>
+    </div>
+  </div></section>
+
+  <section id="contact" style="padding-top:0"><div class="wrap"><div class="contact"><img src="human-conversation-images/parent-child.jpg" alt="Parent and child preparing for school"><div class="contactin"><h2>Have a problem worth solving?</h2><p>Tell us where calls, follow-up, or routine work are slipping through. We will start with the human moment, then build the system around it.</p><a class="btn red" href="#">Contact Nepal Ideas</a></div></div></div></section>
+</main>
+<footer><div class="wrap" style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;width:100%"><span>© Nepal Ideas Pvt. Ltd.</span><span>AdMitra, a product from Nepal Ideas.</span><span>Built with a global outlook. Designed for real-world needs.</span></div></footer>
+<audio id="audio" src="https://nepalideas.com/admitra-demo-call.mp3" preload="metadata"></audio>
+<script>
+const audio=document.getElementById('audio');
+const controls=[['heroPlay','heroFill','heroTime'],['samplePlay','sampleFill','sampleTime']].map(([b,f,t])=>({b:document.getElementById(b),f:document.getElementById(f),t:document.getElementById(t)}));
+const msgs=[...document.querySelectorAll('.msg')];
+function fmt(s){s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
+function sync(){const d=audio.duration||79.38;controls.forEach(c=>{c.b.textContent=audio.paused?'▶':'❚❚';c.f.style.width=(audio.currentTime/d*100)+'%';c.t.textContent=fmt(audio.currentTime)+' / '+fmt(d)});let active=null;msgs.forEach(m=>{if(audio.currentTime>=parseFloat(m.dataset.start))active=m});msgs.forEach(m=>m.classList.toggle('active',m===active))}
+controls.forEach(c=>c.b.addEventListener('click',()=>{audio.paused?audio.play():audio.pause()}));
+audio.addEventListener('timeupdate',sync);audio.addEventListener('play',sync);audio.addEventListener('pause',sync);audio.addEventListener('loadedmetadata',sync);sync();
+</script>
+</body>
+</html>
