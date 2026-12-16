@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nepal Ideas | Technology, AI and Software Solutions</title>
+<title>Home | Nepal Ideas</title>
 <meta name="description" content="Nepal Ideas builds intelligent products and connected technology solutions through software engineering, applied AI and workflow automation.">
 <meta name="robots" content="noindex,nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -55,15 +55,26 @@ footer{padding:34px 0 48px;color:var(--muted);display:flex;justify-content:space
 .contact{background:radial-gradient(circle at 82% 18%,rgba(200,16,46,.5),transparent 34%),linear-gradient(120deg,#171412,#2b1a1e)}
 @media(max-width:900px){.modernvisual{min-height:0}.system{grid-template-columns:1fr;padding:34px 24px}.coreareas{grid-template-columns:1fr}.corearea{min-height:0}.corearea h3{margin-top:24px}}
 </style>
+<style>
+.links a.active{color:var(--red)}
+.pagehero{text-align:center;padding:72px 0 20px}.pagehero h1{font-size:clamp(3.2rem,7vw,6rem);line-height:.98;letter-spacing:-.055em;margin:16px auto 0;max-width:900px}.pagehero h1 span{color:var(--red)}.pagehero p{font-size:clamp(1.1rem,2vw,1.35rem);line-height:1.6;color:var(--muted);max-width:760px;margin:24px auto 0}
+.demostrip{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;background:var(--ink);color:#fff;border-radius:30px;padding:42px}.demostrip h2{font-family:Fraunces,serif;font-size:clamp(2.2rem,4vw,3.5rem);line-height:1.02;margin:10px 0}.demostrip p{color:#d8cdb8;line-height:1.65;margin:0}.demostrip .kicker{color:#e8b7bf}
+@media(max-width:900px){.demostrip{grid-template-columns:1fr;padding:32px 24px}.pagehero{padding-top:48px}}
+</style>
+<style>
+.menubtn{display:none;border:1px solid #d8cec0;background:#fff;border-radius:999px;padding:10px 14px;font-weight:800;cursor:pointer}
+@media(max-width:900px){.menubtn{display:inline-flex}.links{position:relative}.links a:not(.btn){display:none}.links.open{position:absolute;top:64px;right:16px;flex-direction:column;align-items:stretch;background:#fffdf8;border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:0 20px 50px rgba(0,0,0,.16);min-width:190px}.links.open a:not(.btn){display:block;padding:10px 12px}.links.open .btn{justify-content:center}.hero .sub,.pagehero p{padding:0 4px;overflow-wrap:break-word}}
+</style>
+<script>document.addEventListener('DOMContentLoaded',()=>{const b=document.querySelector('.menubtn'),l=document.querySelector('.links');if(b&&l)b.addEventListener('click',()=>l.classList.toggle('open'))});</script>
 </head>
 <body>
-<header class="nav"><div class="wrap navin"><img class="logo" src="nepalideas-logo-final.png" alt="Nepal Ideas"><nav class="links"><a href="#home">Home</a><a href="#products">Products</a><a href="#what-we-do">What We Do</a><a href="#about">About</a><a href="#contact">Contact</a><a class="btn dark" href="tel:+14256664025">Call Yeti</a></nav></div></header>
+<header class="nav"><div class="wrap navin"><a href="index.html"><img class="logo" src="nepalideas-logo-final.png" alt="Nepal Ideas"></a><button class="menubtn" aria-label="Open menu">Menu</button><nav class="links"><a class="active" href="index.html">Home</a><a class="" href="products.html">Products</a><a class="" href="about.html">About</a><a class="" href="#contact">Contact</a><a class="btn dark" href="tel:+14256664025">Call Yeti</a></nav></div></header>
 <main>
   <div class="wrap hero" id="home">
     <div class="kicker">Your technology partner, from idea to implementation</div>
     <h1>Imagine<span>.</span> Build<span>.</span> Scale<span>.</span></h1>
     <p class="sub"><em>Ideas engineered for impact.</em><br>We build intelligent products and connected technology solutions that solve real-world business problems.</p>
-    <div class="ctas"><a class="btn red" href="#products">Explore Products</a><a class="btn" href="#what-we-do">What We Do</a></div>
+    <div class="ctas"><a class="btn red" href="products.html">Explore Products</a><a class="btn" href="#what-we-do">What We Do</a></div>
 
     <div class="modernvisual" role="img" aria-label="Modern connected technology system for applied AI, automation and software products">
       <div class="system">
@@ -98,54 +109,12 @@ footer{padding:34px 0 48px;color:var(--muted);display:flex;justify-content:space
       <article class="moment"><time>7:43 PM</time><h3>AdMitra answers as the school</h3><p>It greets the parent in Nepali or English, answers approved questions, and captures the child’s details and phone number.</p></article>
       <article class="moment"><time>9:00 AM</time><h3>The office starts with a list</h3><div class="morning"><div class="row"><div><strong>Sunita Sharma</strong><br><span>Class 1 · Fees and documents</span></div><span class="pill new">New</span></div><div class="row"><div><strong>Ramesh Karki</strong><br><span>Class 6 · Transfer and bus route</span></div><span class="pill visit">Visit requested</span></div></div></article>
     </div>
-  </div></section>
+  <div class="ctas"><a class="btn red" href="products.html">Explore AdMitra</a><a class="btn" href="products.html#sample">Hear AdMitra</a></div></div></section>
 
-  <section id="sample" style="padding-top:0"><div class="wrap"><div class="sample">
-    <div><div class="kicker">Hear AdMitra</div><h2>One admission call, start to finish.</h2><p>This staged sample uses a fictional school, child, and number. It shows the shape of a real AdMitra conversation: greeting, questions, documents, visit request, and contact capture.</p><div class="miniplayer"><button class="play" id="samplePlay" aria-label="Play sample call">▶</button><div class="track"><div class="fill" id="sampleFill"></div></div><span class="time" id="sampleTime" style="color:#d8cdb8">0:00 / 1:19</span></div><p style="font-size:.92rem">Demo call: <b style="color:#fff">+1 (425) 666-4025</b><br>“नमस्कार! म Yeti, Nepal Ideas को AI सहायक हुँ।” Nepal Ideas वा AdMitra बारे सोध्नुहोस्।</p></div>
-    <div class="transcript" id="transcript">
-      <div class="msg" data-start="0"><small>AdMitra, as the school</small>नमस्ते, एबीसी स्कूलमा स्वागत छ। म तपाईंलाई कसरी सहयोग गर्न सक्छु?</div>
-      <div class="msg parent" data-start="6.21"><small>Parent</small>मेरो छोराको लागि कक्षा एकमा भर्नाको बारेमा बुझ्न चाहेको। भर्ना खुला छ?</div>
-      <div class="msg" data-start="13.30"><small>AdMitra</small>छ, कक्षा एकको भर्ना खुला छ। बच्चाको उमेर कति भयो?</div>
-      <div class="msg parent" data-start="18.79"><small>Parent</small>छ वर्ष पुग्यो। शुल्क र चाहिने कागजातहरू के के हुन्?</div>
-      <div class="msg" data-start="24.12"><small>AdMitra</small>भर्ना शुल्क र मासिक शुल्कको जानकारी दिन्छु। जन्मदर्ता, अभिभावकको नागरिकता, र अघिल्लो विद्यालयको रिपोर्ट कार्ड चाहिन्छ।</div>
-      <div class="msg parent" data-start="41.10"><small>Parent</small>विद्यालय हेर्न आउन मिल्छ?</div>
-      <div class="msg" data-start="52.43"><small>AdMitra</small>मिल्छ। तपाईंको नाम र फोन नम्बर दिनुहोस्, कार्यालयले भ्रमणको समय कन्फर्म गर्नेछ।</div>
-    </div>
-  </div></div></section>
-
-  <section style="padding-top:0"><div class="wrap">
-    <div class="sectionhead"><div class="kicker">How We Work</div><h2>Understand. Design. Engineer. Evolve.</h2><p>We begin by understanding the problem, then design and build the right solution. As needs change, we help the technology evolve.</p></div>
-    <div class="steps">
-      <article class="step"><b>01</b><h3>Understand</h3><p>We learn about your business, existing processes, challenges and goals before recommending a solution.</p></article>
-      <article class="step"><b>02</b><h3>Design</h3><p>We define the right approach, map the workflow and plan a solution that fits your operational needs.</p></article>
-      <article class="step"><b>03</b><h3>Engineer</h3><p>We build the software, AI capabilities, integrations and automation required to bring the solution to life.</p></article>
-      <article class="step"><b>04</b><h3>Evolve</h3><p>We refine, improve and expand the solution as your business grows and its needs change.</p></article>
-    </div>
-  </div></section>
-
-  <section id="about" style="padding-top:0"><div class="wrap company">
-    <div><div class="kicker">About Nepal Ideas</div><h2>We don’t just build technology.</h2><p class="lead">We build the systems behind better businesses.</p><p>Every business has processes that can work better. Opportunities that go unnoticed. Information scattered across platforms. Workflows that depend too heavily on manual effort.</p><p>At Nepal Ideas, we work alongside businesses to understand these challenges and turn them into practical technology solutions. Our work begins with understanding the problem, not choosing a technology.</p><p><strong>Practical by design. Connected by purpose. Built to evolve.</strong></p></div>
-    <div class="caps">
-      <div class="cap"><b>01</b><div><h3>Solve Real Problems</h3><p>We focus on meaningful challenges, not technology for its own sake.</p></div></div>
-      <div class="cap"><b>02</b><div><h3>Build with Purpose</h3><p>Every product and solution should have a clear reason to exist.</p></div></div>
-      <div class="cap"><b>03</b><div><h3>Think Beyond Individual Tools</h3><p>We look at how systems, information and workflows connect.</p></div></div>
-      <div class="cap"><b>04</b><div><h3>Create Lasting Value</h3><p>We aim to build solutions that can adapt and grow with changing needs.</p></div></div>
-    </div>
-  </div></section>
-
+  <section style="padding-top:0"><div class="wrap"><div class="demostrip"><div><div class="kicker">Demo call</div><h2>Talk to Yeti.</h2><p>Call +1 (425) 666-4025. Yeti answers in Nepali as the Nepal Ideas AI assistant and can explain Nepal Ideas and AdMitra.</p></div><a class="btn red" href="tel:+14256664025">Call Yeti</a></div></div></section>
   <section id="contact" style="padding-top:0"><div class="wrap"><div class="contact"><div class="contactin"><h2>Have a process that could work better?</h2><p>Tell us what you’re trying to solve. We’ll work with you to understand the challenge and explore what the right technology could make possible.</p><a class="btn red" href="mailto:contact@nepalideas.com">Start a Conversation</a><p style="margin-top:18px"><a href="mailto:contact@nepalideas.com">contact@nepalideas.com</a></p></div></div></div></section>
   <img class="skyline" src="nepal-heritage-skyline.jpg" alt="Line illustration of Nepali temples, Boudhanath, mountains and heritage buildings">
 </main>
 <footer><div class="wrap" style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;width:100%"><span>© Nepal Ideas Pvt. Ltd. All rights reserved.</span><span>Your technology partner, from idea to implementation.</span><span>Imagine. Build. Scale. Ideas engineered for impact.</span><span><a href="mailto:contact@nepalideas.com">contact@nepalideas.com</a></span></div></footer>
-<audio id="audio" src="https://nepalideas.com/admitra-demo-call.mp3" preload="metadata"></audio>
-<script>
-const audio=document.getElementById('audio');
-const controls=[['heroPlay','heroFill','heroTime'],['samplePlay','sampleFill','sampleTime']].map(([b,f,t])=>({b:document.getElementById(b),f:document.getElementById(f),t:document.getElementById(t)}));
-const msgs=[...document.querySelectorAll('.msg')];
-function fmt(s){s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
-function sync(){const d=audio.duration||79.38;controls.forEach(c=>{c.b.textContent=audio.paused?'▶':'❚❚';c.f.style.width=(audio.currentTime/d*100)+'%';c.t.textContent=fmt(audio.currentTime)+' / '+fmt(d)});let active=null;msgs.forEach(m=>{if(audio.currentTime>=parseFloat(m.dataset.start))active=m});msgs.forEach(m=>m.classList.toggle('active',m===active))}
-controls.forEach(c=>c.b.addEventListener('click',()=>{audio.paused?audio.play():audio.pause()}));
-audio.addEventListener('timeupdate',sync);audio.addEventListener('play',sync);audio.addEventListener('pause',sync);audio.addEventListener('loadedmetadata',sync);sync();
-</script>
 </body>
 </html>
