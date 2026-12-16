@@ -65,7 +65,7 @@ footer{padding:34px 0 48px;color:var(--muted);display:flex;justify-content:space
 .menubtn{display:none;border:1px solid #d8cec0;background:#fff;border-radius:999px;padding:10px 14px;font-weight:800;cursor:pointer}
 @media(max-width:900px){.menubtn{display:inline-flex}.links{position:relative}.links a:not(.btn){display:none}.links.open{position:absolute;top:64px;right:16px;flex-direction:column;align-items:stretch;background:#fffdf8;border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:0 20px 50px rgba(0,0,0,.16);min-width:190px}.links.open a:not(.btn){display:block;padding:10px 12px}.links.open .btn{justify-content:center}.hero .sub,.pagehero p{padding:0 4px;overflow-wrap:break-word}}
 </style>
-<script>document.addEventListener('DOMContentLoaded',()=>{const b=document.querySelector('.menubtn'),l=document.querySelector('.links');if(b&&l)b.addEventListener('click',()=>l.classList.toggle('open'))});</script>
+<script>document.addEventListener('DOMContentLoaded',()=>{const b=document.querySelector('.menubtn'),l=document.querySelector('.links');if(b&&l)b.addEventListener('click',()=>{const o=l.classList.toggle('open');b.textContent=o?'Close':'Menu';b.setAttribute('aria-label',o?'Close menu':'Open menu')})});</script>
 <style>
 @media(max-width:900px){
  .navin{gap:10px}
@@ -78,9 +78,12 @@ footer{padding:34px 0 48px;color:var(--muted);display:flex;justify-content:space
  .links.open>a.btn{display:none}
 }
 </style>
+<style>
+@media(max-width:900px){.links.open{gap:4px}.links.open>a:not(.btn){padding:12px 14px}.navin .btn.dark{padding:10px 14px;font-size:.9rem}}
+</style>
 </head>
 <body>
-<header class="nav"><div class="wrap navin"><a href="index.html"><img class="logo" src="nepalideas-logo-final.png" alt="Nepal Ideas"></a><button class="menubtn" aria-label="Open menu">Menu</button><nav class="links"><a class="active" href="index.html">Home</a><a class="" href="products.html">Products</a><a class="" href="about.html">About</a><a class="" href="#contact">Contact</a><a class="btn dark" href="tel:+14256664025">Call Yeti</a></nav></div></header>
+<header class="nav"><div class="wrap navin"><a href="index.html"><img class="logo" src="nepalideas-logo-final.png" alt="Nepal Ideas"></a><button class="menubtn" aria-label="Open menu">Menu</button><nav class="links"><a class="active" href="index.html">Home</a><a class="" href="products.html">Products</a><a class="" href="about.html">About</a><a class="" href="#contact">Contact</a></nav><a class="btn dark" href="tel:+14256664025">Call Yeti</a></div></header>
 <main>
   <div class="wrap hero" id="home">
     <div class="kicker">Your technology partner, from idea to implementation</div>
