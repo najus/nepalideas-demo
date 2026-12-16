@@ -81,6 +81,27 @@ footer{padding:34px 0 48px;color:var(--muted);display:flex;justify-content:space
 <style>
 @media(max-width:900px){.links.open{gap:4px}.links.open>a:not(.btn){padding:12px 14px}.navin .btn.dark{padding:10px 14px;font-size:.9rem}}
 </style>
+<style>
+/* HubSpot-inspired theme pass */
+:root{--ink:#213343;--muted:#516f90;--line:#e6edf3;--red:#ff5c35;--blue:#0b6e99;--paper:#ffffff;--card:#ffffff}
+body{background:#fff}
+.nav{background:rgba(255,255,255,.94);border-bottom:1px solid #e6edf3}
+.hero h1,.pagehero h1,.sectionhead h2,.company h2,.systemcopy h2{color:#213343}
+.kicker{color:#ff5c35}
+.btn{border-color:#cbd6e2;box-shadow:0 1px 2px rgba(33,51,67,.06)}
+.btn.red{background:#ff5c35;border-color:#ff5c35;color:#fff;box-shadow:0 8px 20px rgba(255,92,53,.25)}
+.btn.dark{background:#213343;border-color:#213343}
+.corearea,.moment,.area{border-color:#e6edf3;box-shadow:0 10px 30px rgba(33,51,67,.07)}
+.sample{background:linear-gradient(135deg,#213343,#2e475d)}
+.contact{background:radial-gradient(circle at 82% 18%,rgba(255,92,53,.45),transparent 34%),linear-gradient(120deg,#213343,#2e475d)}
+.modernvisual{background:radial-gradient(circle at 78% 18%,rgba(255,92,53,.22),transparent 34%),radial-gradient(circle at 16% 82%,rgba(11,110,153,.20),transparent 38%),linear-gradient(135deg,#213343 0%,#2e475d 100%)}
+.moduleicon{background:#fff1ec;color:#ff5c35}
+.links a.active,.links a:hover{color:#ff5c35}
+footer{border-top:1px solid #e6edf3}
+/* seamless skyline photo */
+.skyline{width:100%;margin:0;display:block;mix-blend-mode:multiply;opacity:.92;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 18%,#000 88%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 18%,#000 88%,transparent 100%)}
+.hero:before{opacity:.38;-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%),linear-gradient(180deg,#000 55%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 30%),linear-gradient(180deg,#000 55%,transparent);mask-composite:intersect}
+</style>
 </head>
 <body>
 <header class="nav"><div class="wrap navin"><a href="index.html"><img class="logo" src="nepalideas-logo-final.png" alt="Nepal Ideas"></a><button class="menubtn" aria-label="Open menu">Menu</button><nav class="links"><a class="" href="index.html">Home</a><a class="active" href="products.html">Products</a><a class="" href="about.html">About</a><a class="" href="#contact">Contact</a></nav><a class="btn dark" href="tel:+14256664025">Call Yeti</a></div></header>
@@ -108,10 +129,10 @@ footer{padding:34px 0 48px;color:var(--muted);display:flex;justify-content:space
     </div>
   </div></div></section>
 
-  <section id="contact" style="padding-top:0"><div class="wrap"><div class="contact"><div class="contactin"><h2>Have a process that could work better?</h2><p>Tell us what you’re trying to solve. We’ll work with you to understand the challenge and explore what the right technology could make possible.</p><a class="btn red" href="mailto:contact@nepalideas.com">Start a Conversation</a><p style="margin-top:18px"><a href="mailto:contact@nepalideas.com">contact@nepalideas.com</a></p></div></div></div></section>
+  <section id="contact" style="padding-top:0"><div class="wrap"><div class="contact"><div class="contactin"><h2>Have a process that could work better?</h2><p>Tell us what you’re trying to solve. We’ll work with you to understand the challenge and explore what the right technology could make possible.</p><a class="btn red" href="mailto:contact@nepalideas.com">Start a Conversation</a></div></div></div></section>
   <img class="skyline" src="nepal-heritage-skyline.jpg" alt="Line illustration of Nepali temples, Boudhanath, mountains and heritage buildings">
 </main>
-<footer><div class="wrap" style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;width:100%"><span>© Nepal Ideas Pvt. Ltd. All rights reserved.</span><span>Your technology partner, from idea to implementation.</span><span>Imagine. Build. Scale. Ideas engineered for impact.</span><span><a href="mailto:contact@nepalideas.com">contact@nepalideas.com</a></span></div></footer>
+<footer><div class="wrap" style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;width:100%"><span>© Nepal Ideas Pvt. Ltd. All rights reserved.</span><span>Your technology partner, from idea to implementation.</span><span><a href="mailto:contact@nepalideas.com">contact@nepalideas.com</a></span></div></footer>
 <audio id="audio" src="https://nepalideas.com/admitra-demo-call.mp3" preload="metadata"></audio>
 <script>
 const audio=document.getElementById('audio');
