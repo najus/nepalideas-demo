@@ -38,6 +38,10 @@ section{padding:76px 0}.sectionhead{max-width:780px;margin:0 auto 42px;text-alig
 footer{padding:34px 0 48px;color:var(--muted);display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;border-top:1px solid var(--line)}
 @media(max-width:900px){.links a:not(.btn){display:none}.nav .btn{padding:10px 14px;font-size:.9rem}.logo{height:30px}.triptych{grid-template-columns:1fr}.photo{min-height:500px}.photo.side{display:none}.moments,.sample,.company{grid-template-columns:1fr}.sample{padding:32px 24px}.contactin{padding:32px 24px}.hero{padding-top:48px}section{padding:54px 0}}
 .areas{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.area{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px}.area h3{font-size:1.45rem;letter-spacing:-.03em;margin:0 0 10px}.area p{color:var(--muted);line-height:1.65;margin:0}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.step{border-top:2px solid var(--ink);padding-top:18px}.step b{color:var(--red)}.step h3{margin:10px 0 8px}.step p{color:var(--muted);line-height:1.6;margin:0}@media(max-width:900px){.areas,.steps{grid-template-columns:1fr}}
+.hero{position:relative;overflow:hidden}.hero:before{content:"";position:absolute;top:-8px;right:-40px;width:min(620px,72vw);height:190px;background:url('nepal-mountains-lineart.jpg') right top/cover no-repeat;opacity:.55;mask-image:linear-gradient(90deg,transparent,#000 28%);-webkit-mask-image:linear-gradient(90deg,transparent,#000 28%);pointer-events:none}.hero>*{position:relative;z-index:1}
+.partner{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;background:#fffdf8;border:1px solid var(--line);border-radius:30px;padding:54px}.partner h2{font-family:Inter,sans-serif;font-size:clamp(2.3rem,4.6vw,4rem);line-height:1.08;letter-spacing:-.045em;margin:0}.partner h2 strong{color:var(--red)}.partner .rule{width:72px;height:6px;background:var(--red);margin:34px 0 24px}.partner .tags{letter-spacing:.42em;font-weight:600}.partnerlist{border-left:1px solid #cfc8bd;padding-left:54px}.partneritem{display:grid;grid-template-columns:64px 1fr;gap:22px;padding:24px 0;border-bottom:1px solid var(--line)}.partneritem:last-child{border-bottom:0}.partneritem svg{width:52px;height:52px;stroke:var(--red);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.partneritem h3{font-size:1.35rem;margin:0 0 7px;letter-spacing:-.025em}.partneritem p{color:var(--muted);line-height:1.6;margin:0}
+.skyline{display:block;width:100%;height:auto;margin-top:18px;mix-blend-mode:multiply}
+@media(max-width:900px){.partner{grid-template-columns:1fr;padding:32px 24px;gap:28px}.partnerlist{border-left:0;padding-left:0}.hero:before{opacity:.32}}
 </style>
 </head>
 <body>
@@ -67,10 +71,13 @@ footer{padding:34px 0 48px;color:var(--muted);display:flex;justify-content:space
 
   <section id="what-we-do"><div class="wrap">
     <div class="sectionhead"><div class="kicker">What We Do</div><h2>Technology should solve a real problem.</h2><p>We combine software engineering, applied AI, intelligent automation and connected systems to make business processes work better. We don’t start with a technology. We start with understanding what needs to improve.</p></div>
-    <div class="areas">
-      <article class="area"><h3>Applied AI</h3><p>Practical artificial intelligence designed to solve real business challenges.</p></article>
-      <article class="area"><h3>Intelligent Automation</h3><p>Connected workflows that reduce repetitive work and improve operational efficiency.</p></article>
-      <article class="area"><h3>Software Products</h3><p>Purpose-built digital products designed around real needs and built to grow.</p></article>
+    <div class="partner">
+      <div><h2>Your technology partner to <strong>build, automate and scale</strong> what drives your business forward.</h2><div class="rule"></div><div class="tags">IDEAS · TECHNOLOGY · IMPACT</div></div>
+      <div class="partnerlist">
+        <article class="partneritem"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8 58 22 32 36 6 22Z"/><path d="m10 34 22 12 22-12"/><path d="m10 46 22 12 22-12"/></svg><div><h3>AI for Real Business Outcomes</h3><p>Apply domain AI to turn information into decisions, efficiency and growth.</p></div></article>
+        <article class="partneritem"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="14" cy="48" r="8"/><circle cx="50" cy="16" r="8"/><path d="M20 42c14-4 10-18 24-20"/></svg><div><h3>Automation that Creates Capacity</h3><p>Eliminate repetitive work, streamline operations and let your team focus on impact.</p></div></article>
+        <article class="partneritem"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="m32 6 24 13v26L32 58 8 45V19Z"/><path d="m8 19 24 13 24-13M32 32v26"/></svg><div><h3>Products that Scale with You</h3><p>Design, build and deliver reliable, future-ready software solutions.</p></div></article>
+      </div>
     </div>
   </div></section>
 
@@ -117,6 +124,7 @@ footer{padding:34px 0 48px;color:var(--muted);display:flex;justify-content:space
   </div></section>
 
   <section id="contact" style="padding-top:0"><div class="wrap"><div class="contact"><img src="human-conversation-images/parent-child.jpg" alt="Parent and child preparing for school"><div class="contactin"><h2>Have a process that could work better?</h2><p>Tell us what you’re trying to solve. We’ll work with you to understand the challenge and explore what the right technology could make possible.</p><a class="btn red" href="mailto:suman@nepalideas.com">Start a Conversation</a></div></div></div></section>
+  <img class="skyline" src="nepal-heritage-skyline.jpg" alt="Line illustration of Nepali temples, Boudhanath, mountains and heritage buildings">
 </main>
 <footer><div class="wrap" style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;width:100%"><span>© Nepal Ideas Pvt. Ltd. All rights reserved.</span><span>Your technology partner, from idea to implementation.</span><span>Imagine. Build. Scale. Ideas engineered for impact.</span><span><a href="mailto:suman@nepalideas.com">suman@nepalideas.com</a></span></div></footer>
 <audio id="audio" src="https://nepalideas.com/admitra-demo-call.mp3" preload="metadata"></audio>
