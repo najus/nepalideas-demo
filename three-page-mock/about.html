@@ -61,9 +61,14 @@ footer{padding:34px 0 48px;color:var(--muted);display:flex;justify-content:space
 .demostrip{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;background:var(--ink);color:#fff;border-radius:30px;padding:42px}.demostrip h2{font-family:Fraunces,serif;font-size:clamp(2.2rem,4vw,3.5rem);line-height:1.02;margin:10px 0}.demostrip p{color:#d8cdb8;line-height:1.65;margin:0}.demostrip .kicker{color:#e8b7bf}
 @media(max-width:900px){.demostrip{grid-template-columns:1fr;padding:32px 24px}.pagehero{padding-top:48px}}
 </style>
+<style>
+.menubtn{display:none;border:1px solid #d8cec0;background:#fff;border-radius:999px;padding:10px 14px;font-weight:800;cursor:pointer}
+@media(max-width:900px){.menubtn{display:inline-flex}.links{position:relative}.links a:not(.btn){display:none}.links.open{position:absolute;top:64px;right:16px;flex-direction:column;align-items:stretch;background:#fffdf8;border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:0 20px 50px rgba(0,0,0,.16);min-width:190px}.links.open a:not(.btn){display:block;padding:10px 12px}.links.open .btn{justify-content:center}.hero .sub,.pagehero p{padding:0 4px;overflow-wrap:break-word}}
+</style>
+<script>document.addEventListener('DOMContentLoaded',()=>{const b=document.querySelector('.menubtn'),l=document.querySelector('.links');if(b&&l)b.addEventListener('click',()=>l.classList.toggle('open'))});</script>
 </head>
 <body>
-<header class="nav"><div class="wrap navin"><a href="index.html"><img class="logo" src="nepalideas-logo-final.png" alt="Nepal Ideas"></a><nav class="links"><a class="" href="index.html">Home</a><a class="" href="products.html">Products</a><a class="active" href="about.html">About</a><a class="" href="#contact">Contact</a><a class="btn dark" href="tel:+14256664025">Call Yeti</a></nav></div></header>
+<header class="nav"><div class="wrap navin"><a href="index.html"><img class="logo" src="nepalideas-logo-final.png" alt="Nepal Ideas"></a><button class="menubtn" aria-label="Open menu">Menu</button><nav class="links"><a class="" href="index.html">Home</a><a class="" href="products.html">Products</a><a class="active" href="about.html">About</a><a class="" href="#contact">Contact</a><a class="btn dark" href="tel:+14256664025">Call Yeti</a></nav></div></header>
 <main>
   <div class="wrap pagehero"><div class="kicker">About Nepal Ideas</div><h1>Your technology partner<span>.</span></h1><p>From idea to implementation, we build intelligent products and connected technology solutions for real business problems.</p></div>
   <section id="about" style="padding-top:0"><div class="wrap company">
