@@ -65,7 +65,7 @@ footer{padding:34px 0 48px;color:var(--muted);display:flex;justify-content:space
 .menubtn{display:none;border:1px solid #d8cec0;background:#fff;border-radius:999px;padding:10px 14px;font-weight:800;cursor:pointer}
 @media(max-width:900px){.menubtn{display:inline-flex}.links{position:relative}.links a:not(.btn){display:none}.links.open{position:absolute;top:64px;right:16px;flex-direction:column;align-items:stretch;background:#fffdf8;border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:0 20px 50px rgba(0,0,0,.16);min-width:190px}.links.open a:not(.btn){display:block;padding:10px 12px}.links.open .btn{justify-content:center}.hero .sub,.pagehero p{padding:0 4px;overflow-wrap:break-word}}
 </style>
-<script>document.addEventListener('DOMContentLoaded',()=>{const b=document.querySelector('.menubtn'),l=document.querySelector('.links');if(b&&l)b.addEventListener('click',()=>{const o=l.classList.toggle('open');b.textContent=o?'Close':'Menu';b.setAttribute('aria-label',o?'Close menu':'Open menu')})});</script>
+<script>document.addEventListener('DOMContentLoaded',()=>{const b=document.querySelector('.menubtn'),l=document.querySelector('.links');if(b&&l)b.addEventListener('click',()=>{const o=l.classList.toggle('open');b.classList.toggle('open',o);b.querySelector('.menulabel').textContent=o?'Close':'Menu';b.setAttribute('aria-label',o?'Close menu':'Open menu');b.setAttribute('aria-expanded',o)})});</script>
 <style>
 @media(max-width:900px){
  .navin{gap:10px}
@@ -102,9 +102,30 @@ footer{border-top:1px solid #e6edf3}
 .skyline{width:100%;margin:0;display:block;mix-blend-mode:multiply;opacity:.92;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 18%,#000 88%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 18%,#000 88%,transparent 100%)}
 .hero:before{opacity:.38;-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%),linear-gradient(180deg,#000 55%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 30%),linear-gradient(180deg,#000 55%,transparent);mask-composite:intersect}
 </style>
+<style>
+/* Animated menu, HubSpot-style */
+.links>a:not(.btn){position:relative;padding-bottom:4px}
+.links>a:not(.btn):after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;border-radius:99px;background:#ff5c35;transition:width .28s ease}
+.links>a:not(.btn):hover:after,.links>a.active:after{width:100%}
+.menubtn{align-items:center;gap:9px}
+.burger{display:inline-flex;flex-direction:column;gap:4px;width:18px}
+.burger span{display:block;height:2px;border-radius:99px;background:#213343;transition:transform .32s cubic-bezier(.4,0,.2,1),opacity .2s ease,width .32s ease}
+.burger span:nth-child(2){width:70%}
+.menubtn.open .burger span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menubtn.open .burger span:nth-child(2){opacity:0;width:0}
+.menubtn.open .burger span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+@media(max-width:900px){
+ .links{opacity:0;transform:translateY(-10px) scale(.98);transform-origin:top right;pointer-events:none;transition:opacity .28s ease,transform .34s cubic-bezier(.16,1,.3,1)}
+ .links.open{opacity:1;transform:translateY(0) scale(1);pointer-events:auto}
+ .links>a:not(.btn){opacity:0;transform:translateX(14px);transition:opacity .3s ease,transform .34s cubic-bezier(.16,1,.3,1)}
+ .links.open>a:not(.btn){opacity:1;transform:translateX(0)}
+ .links.open>a:nth-child(1){transition-delay:.05s}.links.open>a:nth-child(2){transition-delay:.11s}.links.open>a:nth-child(3){transition-delay:.17s}.links.open>a:nth-child(4){transition-delay:.23s}
+}
+@media(prefers-reduced-motion:reduce){.links,.links>a,.burger span,.links>a:after{transition:none!important}}
+</style>
 </head>
 <body>
-<header class="nav"><div class="wrap navin"><a href="index.html"><img class="logo" src="nepalideas-logo-final.png" alt="Nepal Ideas"></a><button class="menubtn" aria-label="Open menu">Menu</button><nav class="links"><a class="" href="index.html">Home</a><a class="" href="products.html">Products</a><a class="active" href="about.html">About</a><a class="" href="#contact">Contact</a></nav><a class="btn dark" href="tel:+14256664025">Call Yeti</a></div></header>
+<header class="nav"><div class="wrap navin"><a href="index.html"><img class="logo" src="nepalideas-logo-final.png" alt="Nepal Ideas"></a><button class="menubtn" aria-label="Open menu" aria-expanded="false"><span class="burger" aria-hidden="true"><span></span><span></span><span></span></span><span class="menulabel">Menu</span></button><nav class="links"><a class="" href="index.html">Home</a><a class="" href="products.html">Products</a><a class="active" href="about.html">About</a><a class="" href="#contact">Contact</a></nav><a class="btn dark" href="tel:+14256664025">Call Yeti</a></div></header>
 <main>
   <div class="wrap pagehero"><div class="kicker">About Nepal Ideas</div><h1>Your technology partner<span>.</span></h1><p>From idea to implementation, we build intelligent products and connected technology solutions for real business problems.</p></div>
   <section id="about" style="padding-top:0"><div class="wrap company">
