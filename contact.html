@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Request a demo | Nepal Ideas</title>
-<meta name="description" content="Request an AdMitra demo for your school, or start a conversation with Nepal Ideas.">
+<title>Contact | Nepal Ideas</title>
+<meta name="description" content="Contact Nepal Ideas about AdMitra, applied AI, intelligent automation, or software products.">
 <meta name="robots" content="noindex,nofollow">
 <meta http-equiv="Cache-Control" content="no-cache">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -206,24 +206,22 @@ a:focus-visible,button:focus-visible{outline:3px solid rgba(255,92,53,.45);outli
 <body>
 <header class="nav"><div class="wrap navin"><a href="index.html"><img class="logo" src="nepalideas-logo-final.png" alt="Nepal Ideas"></a><button class="menubtn" aria-label="Open menu" aria-expanded="false"><span class="burger" aria-hidden="true"><span></span><span></span><span></span></span><span class="menulabel">Menu</span></button><nav class="links"><a class="" href="index.html">Home</a><a class="" href="products.html">Products</a><a href="about.html">About</a><a class="" class="active" href="contact.html">Contact</a></nav><a class="btn dark" href="tel:+14256664025">Call Yeti</a></div></header>
 <main><section><div class="wrap" style="max-width:760px">
-<div class="kicker">Request a demo</div>
-<h1 style="font-size:clamp(2.4rem,5vw,3.6rem);letter-spacing:-.04em;margin:12px 0 0">See AdMitra with your school in mind.</h1>
-<p style="color:#516f90;line-height:1.65;font-size:1.05rem">Tell us a little about your school. We will reply to arrange a demo. Prefer to talk first? Call Yeti, our AI assistant, at <a href="tel:+14256664025" style="font-weight:700">+1 (425) 666-4025</a>.</p>
-<form id="demoform" style="display:grid;gap:16px;margin-top:28px">
+<div class="kicker">Contact</div>
+<h1 style="font-size:clamp(2.4rem,5vw,3.6rem);letter-spacing:-.04em;margin:12px 0 0">Start a conversation.</h1>
+<p style="color:#516f90;line-height:1.65;font-size:1.05rem">Tell us what you are trying to solve. For an AdMitra demo for your school, use the <a href="products.html#demo" style="font-weight:700">demo request on the Products page</a>. Prefer to talk first? Call Yeti, our AI assistant, at <a href="tel:+14256664025" style="font-weight:700">+1 (425) 666-4025</a>, or email <a href="mailto:contact@nepalideas.com" style="font-weight:700">contact@nepalideas.com</a>.</p>
+<form id="contactform" style="display:grid;gap:16px;margin-top:28px">
 <label>Your name<input required name="name" autocomplete="name" style="display:block;width:100%;margin-top:6px;padding:13px 14px;border:1px solid #d7e0e9;border-radius:12px;font:inherit"></label>
-<label>School<input required name="school" autocomplete="organization" style="display:block;width:100%;margin-top:6px;padding:13px 14px;border:1px solid #d7e0e9;border-radius:12px;font:inherit"></label>
-<label>Your role<input name="role" placeholder="Principal, admissions head, administrator" style="display:block;width:100%;margin-top:6px;padding:13px 14px;border:1px solid #d7e0e9;border-radius:12px;font:inherit"></label>
 <label>Email<input required type="email" name="email" autocomplete="email" style="display:block;width:100%;margin-top:6px;padding:13px 14px;border:1px solid #d7e0e9;border-radius:12px;font:inherit"></label>
-<label>Admission calls in a busy month<select name="volume" style="display:block;width:100%;margin-top:6px;padding:13px 14px;border:1px solid #d7e0e9;border-radius:12px;font:inherit;background:#fff"><option>Under 100</option><option>100 to 500</option><option>500 to 1,000</option><option>Over 1,000</option><option>Not sure</option></select></label>
-<label>Anything we should know?<textarea name="notes" rows="4" style="display:block;width:100%;margin-top:6px;padding:13px 14px;border:1px solid #d7e0e9;border-radius:12px;font:inherit"></textarea></label>
+<label>What is this about?<select name="topic" style="display:block;width:100%;margin-top:6px;padding:13px 14px;border:1px solid #d7e0e9;border-radius:12px;font:inherit;background:#fff"><option>AdMitra</option><option>Applied AI</option><option>Intelligent automation</option><option>Software products</option><option>Partnership</option><option>Something else</option></select></label>
+<label>Message<textarea required name="message" rows="5" style="display:block;width:100%;margin-top:6px;padding:13px 14px;border:1px solid #d7e0e9;border-radius:12px;font:inherit"></textarea></label>
 <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
-<button class="btn red" type="submit" style="justify-content:center">Request demo</button>
-<p style="color:#516f90;font-size:.92rem;margin:0">Submitting opens your email app addressed to contact@nepalideas.com with these details filled in. Nothing is sent until you press send there.</p>
+<button class="btn red" type="submit" style="justify-content:center">Send message</button>
+<p style="color:#516f90;font-size:.92rem;margin:0">Submitting opens your email app addressed to contact@nepalideas.com with your message filled in.</p>
 </form></div></section></main>
-<script>
-document.getElementById('demoform').addEventListener('submit',function(e){e.preventDefault();var f=new FormData(e.target);if(f.get('website'))return;
-var body='Name: '+f.get('name')+'\nSchool: '+f.get('school')+'\nRole: '+f.get('role')+'\nEmail: '+f.get('email')+'\nAdmission calls in a busy month: '+f.get('volume')+'\nNotes: '+f.get('notes');
-location.href='mailto:contact@nepalideas.com?subject='+encodeURIComponent('AdMitra demo request: '+f.get('school'))+'&body='+encodeURIComponent(body);});
-</script>
+<script>document.getElementById('contactform').addEventListener('submit',function(e){e.preventDefault();var f=new FormData(e.target);if(f.get('website'))return;var body='Name: '+f.get('name')+'
+Email: '+f.get('email')+'
+Topic: '+f.get('topic')+'
+
+'+f.get('message');location.href='mailto:contact@nepalideas.com?subject='+encodeURIComponent('Nepal Ideas: '+f.get('topic'))+'&body='+encodeURIComponent(body);});</script>
 </body>
 </html>

@@ -9,7 +9,8 @@
 ## Company
 
 - [About Nepal Ideas](https://nepalideas.com/about/): Your technology partner, from idea to implementation. Applied AI, intelligent automation, and software products.
-- [Request a demo](https://nepalideas.com/contact/): Demo request form for schools.
+- [Request an AdMitra demo](https://nepalideas.com/products/#demo): Demo request form for schools, on the Products page.
+- [Contact Nepal Ideas](https://nepalideas.com/contact/): General contact form.
 
 ## Contact
 
