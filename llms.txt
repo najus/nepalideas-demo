@@ -1,0 +1,18 @@
+# Nepal Ideas
+
+> Nepal Ideas Pvt. Ltd. builds intelligent products and connected technology solutions. Imagine. Build. Scale.
+
+## Products
+
+- [AdMitra](https://nepalideas.com/products/): AI voice assistant for school admissions, a product from Nepal Ideas. Answers parent admission calls in Nepali and English when the school office is busy or closed, using information approved by the school. Captures inquiries and visit requests for the office, with a transcript of every call. Pricing is one plan per school, monthly, including call minutes; contact for pricing.
+
+## Company
+
+- [About Nepal Ideas](https://nepalideas.com/about/): Your technology partner, from idea to implementation. Applied AI, intelligent automation, and software products.
+- [Request a demo](https://nepalideas.com/contact/): Demo request form for schools.
+
+## Contact
+
+- Email: contact@nepalideas.com
+- Demo line: +1 (425) 666-4025 (Yeti, the Nepal Ideas AI assistant, answers in Nepali and English)
+- Customer login: https://app.nepalideas.com
